@@ -1,0 +1,20 @@
+/* Berg's Towing — night roadside recovery scene (CSS-only, no photographs) */
+.scene{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.14);aspect-ratio:16/10;background:linear-gradient(180deg,#1a1418 0%,#120d10 45%,#090607 100%);box-shadow:0 24px 60px rgba(0,0,0,.5);}
+.scene .sky{position:absolute;inset:0;background:radial-gradient(600px 220px at 78% 16%,rgba(255,92,77,.16),transparent 62%),radial-gradient(420px 180px at 12% 10%,rgba(120,150,255,.09),transparent 65%);}
+.scene .road{position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(0,0,0,.25));border-top:1px solid rgba(255,255,255,.1);}
+.scene .lane{position:absolute;left:6%;right:6%;bottom:22%;height:2px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.5) 0 26px,transparent 26px 54px);opacity:.55;}
+.scene .lines{position:absolute;left:0;right:0;bottom:0;height:30%;background:repeating-linear-gradient(90deg,rgba(0,0,0,.35) 0 1px,transparent 1px 52px);transform:perspective(400px) rotateX(48deg);transform-origin:bottom;}
+.scene .wrecker{position:absolute;left:14%;bottom:26%;width:44%;height:26%;}
+.scene .cab{position:absolute;left:0;bottom:0;width:42%;height:78%;border-radius:6px 4px 3px 3px;background:linear-gradient(170deg,#3a2f33,#1d1719);}
+.scene .cab::before{content:"";position:absolute;right:6%;top:12%;width:44%;height:34%;border-radius:3px;background:linear-gradient(180deg,rgba(150,190,255,.28),rgba(150,190,255,.05));}
+.scene .bed{position:absolute;left:40%;bottom:0;width:56%;height:56%;border-radius:3px;background:linear-gradient(180deg,#2e2529,#181315);}
+.scene .boom{position:absolute;left:34%;bottom:52%;width:6%;height:52%;background:linear-gradient(180deg,#4a3c41,#241c1f);transform-origin:bottom left;transform:rotate(28deg);border-radius:3px;}
+.scene .wheelr{position:absolute;bottom:-4%;width:16%;height:22%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#2b2327,#100c0e 70%);box-shadow:inset 0 0 8px rgba(0,0,0,.8);}
+.scene .wheelr.a{left:6%;}.scene .wheelr.b{left:64%;}
+.scene .beacon{position:absolute;left:42%;bottom:80%;width:9%;height:9%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffd0c8,#ff5c4d 60%,rgba(255,92,77,0) 75%);box-shadow:0 0 34px rgba(255,92,77,.85),0 0 70px rgba(255,92,77,.45);}
+.scene .glow{position:absolute;left:38%;bottom:60%;width:40%;height:60%;background:radial-gradient(ellipse at 50% 60%,rgba(255,92,77,.28),transparent 65%);}
+.scene .cone{position:absolute;bottom:20%;width:5%;height:10%;clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);background:linear-gradient(180deg,#ff7a2f,#a8410a);}
+.scene .cone.a{left:70%;}.scene .cone.b{left:80%;opacity:.85;}
+.scene .vignette{position:absolute;inset:0;background:radial-gradient(115% 85% at 45% 45%,transparent 34%,rgba(0,0,0,.7) 100%);}
+.scene .caption{position:absolute;left:0;right:0;bottom:0;padding:18px 22px;background:linear-gradient(transparent,rgba(6,4,5,.94));color:#fff;font-size:.86rem;}
+.scene .caption b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:1.2rem;text-transform:uppercase;letter-spacing:.03em;}
