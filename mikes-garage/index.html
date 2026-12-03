@@ -5,145 +5,438 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mike's Garage &amp; Auto Repair — Tampa, FL</title>
 <meta name="description" content="Family owned auto repair in Tampa since 1991. Electrical specialists. All makes and models. Call (813) 988-5689.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#151b26; --muted:#5a6672; --line:#e3e7ec; --accent:#1d4ed8; --accent-dark:#1739a8; --bg:#f5f7fa; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
-  .wrap { max-width:1000px; margin:0 auto; padding:0 20px; }
-  header { position:sticky; top:0; background:rgba(255,255,255,0.96); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); z-index:10; }
-  .bar { display:flex; align-items:center; justify-content:space-between; gap:14px; padding:14px 0; flex-wrap:wrap; }
-  .brand { font-weight:800; font-size:1.15rem; letter-spacing:-0.01em; }
-  .brand small { display:block; font-weight:500; font-size:0.72rem; color:var(--muted); letter-spacing:0.06em; text-transform:uppercase; }
-  .bar-cta { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
-  .phone { font-weight:700; color:var(--accent); text-decoration:none; font-size:1.05rem; white-space:nowrap; }
-  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:12px 20px; border-radius:6px; font-weight:600; font-size:0.95rem; }
-  .btn:hover { background:var(--accent-dark); }
-  .btn.ghost { background:#fff; color:var(--accent); border:1.5px solid var(--accent); }
-  .hero { background:var(--bg); border-bottom:1px solid var(--line); padding:52px 0 46px; }
-  .hero-grid { display:grid; grid-template-columns:1.15fr 0.85fr; gap:36px; align-items:center; }
-  @media (max-width:760px){ .hero-grid { grid-template-columns:1fr; gap:24px; } .hero { padding:34px 0 30px; } h1 { font-size:1.6rem !important; } }
-  h1 { font-size:2.15rem; line-height:1.2; margin:0 0 14px; letter-spacing:-0.02em; }
-  .lead { font-size:1.08rem; color:var(--muted); margin:0 0 24px; }
-  .hero-actions { display:flex; gap:12px; flex-wrap:wrap; }
-  .facts { background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px; }
-  .facts h2 { font-size:0.8rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted); margin:0 0 14px; }
-  .fact { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px solid var(--line); font-size:0.95rem; }
-  .fact:last-child { border-bottom:none; }
-  .fact b { font-weight:700; }
-  h2.sec { font-size:1.5rem; margin:0 0 6px; letter-spacing:-0.01em; }
-  .sec-sub { color:var(--muted); margin:0 0 26px; }
-  section { padding:48px 0; }
-  .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:16px; }
-  .svc { border:1px solid var(--line); border-radius:10px; padding:18px; background:#fff; }
-  .svc h3 { margin:0 0 8px; font-size:1.02rem; }
-  .svc p { margin:0; color:var(--muted); font-size:0.94rem; }
-  .why { background:var(--bg); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
-  .why ul { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
-  .why li { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px; }
-  .why b { display:block; margin-bottom:6px; }
-  .why span { color:var(--muted); font-size:0.94rem; }
-  table { border-collapse:collapse; width:100%; font-size:0.96rem; }
-  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); }
-  th { background:var(--bg); font-weight:600; }
-  .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
-  @media (max-width:700px){ .contact-grid { grid-template-columns:1fr; } }
-  .cbox { border:1px solid var(--line); border-radius:10px; padding:20px; }
-  .cbox p { margin:0 0 10px; }
-  .cbox p:last-child { margin-bottom:0; }
-  .cbox a { color:var(--accent); }
-  footer { border-top:1px solid var(--line); background:var(--bg); padding:26px 0 36px; color:var(--muted); font-size:0.9rem; }
-  .demo-note { background:#fff8e1; border:1px solid #f0d999; border-radius:8px; padding:14px 16px; font-size:0.9rem; margin:0 0 22px; }
+  :root{
+    --ink:#0d1117; --ink-2:#1a222d; --muted:#5c6b7a; --line:#e4e8ee; --line-2:#cdd5df;
+    --accent:#e8590c; --accent-2:#ff7a2f; --accent-dark:#c2450a;
+    --steel:#0f1720; --bg:#f6f8fa; --white:#fff;
+    --radius:14px; --shadow:0 1px 2px rgba(13,17,23,.06),0 8px 24px rgba(13,17,23,.07);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3,.cond{font-family:"Barlow Condensed",Inter,sans-serif;letter-spacing:.005em;}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px;}
+  .eyebrow{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);}
+
+  /* topbar */
+  .topbar{background:var(--steel);color:#c9d3de;font-size:.83rem;}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 22px;flex-wrap:wrap;}
+  .topbar b{color:#fff;}
+  .topbar .dot{color:var(--accent-2);}
+
+  /* header */
+  header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 22px;}
+  .logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);}
+  .logo-mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));display:grid;place-items:center;color:#fff;font-family:"Barlow Condensed";font-weight:700;font-size:1.35rem;flex:none;}
+  .logo-txt{font-family:"Barlow Condensed";font-weight:700;font-size:1.32rem;line-height:1.05;}
+  .logo-txt small{display:block;font-family:Inter;font-weight:500;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  nav{display:flex;gap:22px;align-items:center;}
+  nav a{color:var(--ink-2);text-decoration:none;font-size:.93rem;font-weight:500;}
+  nav a:hover{color:var(--accent);}
+  .bar-cta{display:flex;align-items:center;gap:14px;}
+  .tel{font-weight:700;color:var(--ink);text-decoration:none;font-size:1.02rem;white-space:nowrap;}
+  .tel:hover{color:var(--accent);}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-weight:600;font-size:.95rem;border:none;cursor:pointer;box-shadow:0 4px 14px rgba(232,89,12,.28);transition:.18s;}
+  .btn:hover{background:var(--accent-dark);transform:translateY(-1px);}
+  .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45);box-shadow:none;}
+  .btn.ghost:hover{background:rgba(255,255,255,.1);border-color:#fff;}
+  .btn.dark{background:var(--ink);box-shadow:none;}
+  .btn.dark:hover{background:#000;}
+  .menu-btn{display:none;background:none;border:1px solid var(--line-2);border-radius:9px;padding:9px 12px;font-size:1.1rem;cursor:pointer;}
+
+  /* hero */
+  .hero{position:relative;background:var(--steel);color:#fff;overflow:hidden;}
+  .hero::before{content:"";position:absolute;inset:0;background:
+     radial-gradient(900px 420px at 88% -10%,rgba(232,89,12,.34),transparent 62%),
+     radial-gradient(700px 400px at 8% 110%,rgba(29,78,216,.22),transparent 60%),
+     linear-gradient(180deg,#0f1720,#131d29);}
+  .hero::after{content:"";position:absolute;inset:0;opacity:.30;
+     background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);
+     background-size:56px 56px;mask-image:radial-gradient(70% 70% at 50% 40%,#000 30%,transparent 100%);}
+  .hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:74px 22px 78px;}
+  .hero h1{font-size:3.55rem;line-height:1.04;margin:16px 0 18px;font-weight:700;text-transform:uppercase;}
+  .hero h1 em{font-style:normal;color:var(--accent-2);}
+  .hero p.lead{font-family:Inter;font-size:1.09rem;color:#c3cedb;max-width:36rem;margin:0 0 30px;line-height:1.65;}
+  .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:30px;}
+  .trust{display:flex;gap:26px;flex-wrap:wrap;padding-top:26px;border-top:1px solid rgba(255,255,255,.14);}
+  .trust div{font-size:.86rem;color:#a9b6c5;}
+  .trust b{display:block;font-family:"Barlow Condensed";font-size:1.6rem;color:#fff;font-weight:700;line-height:1.1;}
+
+  /* quote card */
+  .quote{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:8px;backdrop-filter:blur(6px);box-shadow:0 24px 60px rgba(0,0,0,.35);}
+  .quote-in{background:#fff;border-radius:13px;padding:24px;color:var(--ink);}
+  .quote h2{font-size:1.4rem;margin:0 0 4px;text-transform:uppercase;}
+  .quote .sub{font-size:.88rem;color:var(--muted);margin:0 0 18px;}
+  .field{margin-bottom:12px;}
+  .field label{display:block;font-size:.79rem;font-weight:600;color:var(--ink-2);margin-bottom:5px;letter-spacing:.02em;}
+  .field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid var(--line-2);border-radius:9px;font:inherit;font-size:.93rem;background:#fcfdfe;color:var(--ink);}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(232,89,12,.35);border-color:var(--accent);}
+  .field textarea{resize:vertical;min-height:74px;}
+  .quote .btn{width:100%;text-align:center;}
+  .quote .fine{font-size:.75rem;color:var(--muted);margin:11px 0 0;text-align:center;}
+
+  /* trust strip */
+  .strip{background:var(--bg);border-bottom:1px solid var(--line);}
+  .strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:2px;padding:0 22px;}
+  .strip-item{display:flex;gap:11px;align-items:flex-start;padding:20px 6px;}
+  .strip-item .ico{width:34px;height:34px;border-radius:9px;background:#fff;border:1px solid var(--line-2);display:grid;place-items:center;font-size:1rem;flex:none;}
+  .strip-item b{display:block;font-size:.93rem;}
+  .strip-item span{font-size:.83rem;color:var(--muted);}
+
+  section{padding:74px 0;}
+  .sec-head{max-width:620px;margin-bottom:34px;}
+  .sec-head h2{font-size:2.35rem;margin:10px 0 10px;text-transform:uppercase;line-height:1.08;}
+  .sec-head p{color:var(--muted);margin:0;font-size:1.02rem;}
+
+  /* services */
+  .svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(288px,1fr));gap:20px;}
+  .svc{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:#fff;transition:.2s;position:relative;overflow:hidden;}
+  .svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:.25s;}
+  .svc:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:var(--line-2);}
+  .svc:hover::before{transform:scaleY(1);}
+  .svc .ico{width:46px;height:46px;border-radius:11px;background:linear-gradient(135deg,rgba(232,89,12,.13),rgba(232,89,12,.05));display:grid;place-items:center;font-size:1.35rem;margin-bottom:16px;}
+  .svc h3{font-size:1.35rem;margin:0 0 8px;text-transform:uppercase;}
+  .svc p{margin:0 0 14px;color:var(--muted);font-size:.94rem;}
+  .svc ul{margin:0;padding:0;list-style:none;font-size:.88rem;color:var(--ink-2);}
+  .svc li{padding-left:19px;position:relative;margin-bottom:5px;}
+  .svc li::before{content:"\2713";position:absolute;left:0;color:var(--accent);font-weight:700;}
+
+  /* about split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;}
+  .about{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .photo{border-radius:16px;overflow:hidden;border:1px solid var(--line-2);background:var(--steel);aspect-ratio:4/3;position:relative;box-shadow:var(--shadow);}
+  .photo::before{content:"";position:absolute;inset:0;background:
+    repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px),
+    radial-gradient(420px 260px at 70% 10%,rgba(232,89,12,.30),transparent 65%),
+    linear-gradient(160deg,#1a2431,#0e151d);}
+  .photo .cap{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;background:linear-gradient(transparent,rgba(8,12,17,.88));color:#fff;font-size:.86rem;}
+  .photo .cap b{font-family:"Barlow Condensed";font-size:1.15rem;display:block;text-transform:uppercase;letter-spacing:.03em;}
+  .vals{list-style:none;padding:0;margin:0;}
+  .vals li{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line-2);}
+  .vals li:last-child{border-bottom:none;}
+  .vals .num{font-family:"Barlow Condensed";font-weight:700;font-size:1.5rem;color:var(--accent);line-height:1;min-width:34px;}
+  .vals b{display:block;font-size:1rem;}
+  .vals span{font-size:.92rem;color:var(--muted);}
+
+  /* reviews */
+  .reviews{background:var(--steel);color:#fff;}
+  .reviews .sec-head h2{color:#fff;}
+  .reviews .sec-head p{color:#a9b6c5;}
+  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
+  .rev{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:var(--radius);padding:24px;}
+  .stars{color:#ffb020;font-size:1rem;letter-spacing:2px;margin-bottom:12px;}
+  .rev blockquote{margin:0 0 16px;font-size:.98rem;color:#dfe6ee;line-height:1.62;}
+  .rev .who{font-size:.85rem;color:#8fa0b2;border-top:1px solid rgba(255,255,255,.12);padding-top:13px;}
+  .rev .who b{color:#fff;display:block;}
+  .rating-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:var(--radius);padding:22px 26px;margin-bottom:34px;}
+  .rating-band .big{font-family:"Barlow Condensed";font-size:3.1rem;font-weight:700;line-height:1;}
+  .rating-band .meta{font-size:.9rem;color:#a9b6c5;}
+
+  /* hours + map */
+  .info{display:grid;grid-template-columns:1fr 1.25fr;gap:30px;}
+  .card{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:#fff;}
+  .card h3{font-size:1.3rem;margin:0 0 16px;text-transform:uppercase;}
+  table.hours{width:100%;border-collapse:collapse;font-size:.94rem;}
+  table.hours td{padding:9px 0;border-bottom:1px solid var(--line);}
+  table.hours td:last-child{text-align:right;font-weight:600;}
+  table.hours tr:last-child td{border-bottom:none;}
+  .closed{color:var(--muted);font-weight:500 !important;}
+  .open-now{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:600;background:rgba(22,163,74,.1);color:#15803d;padding:4px 10px;border-radius:999px;margin-bottom:14px;}
+  .open-now i{width:7px;height:7px;border-radius:50%;background:#16a34a;display:block;}
+  .map{border:1px solid var(--line-2);border-radius:var(--radius);overflow:hidden;min-height:330px;position:relative;background:#e8edf2;}
+  .map iframe{width:100%;height:100%;border:0;position:absolute;inset:0;}
+
+  /* contact */
+  .contact{background:var(--bg);border-top:1px solid var(--line);}
+  .cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:30px;}
+  .cbox{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
+  .cbox .ico{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,rgba(232,89,12,.13),rgba(232,89,12,.05));display:grid;place-items:center;font-size:1.2rem;margin-bottom:14px;}
+  .cbox b{display:block;font-size:.79rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:6px;}
+  .cbox a{color:var(--ink);text-decoration:none;font-weight:600;font-size:1.06rem;}
+  .cbox a:hover{color:var(--accent);}
+  .cbox p{margin:0;font-size:.95rem;color:var(--muted);}
+
+  /* cta band */
+  .band{background:linear-gradient(120deg,var(--accent),var(--accent-dark));color:#fff;padding:52px 0;}
+  .band .wrap{display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;}
+  .band h2{font-size:2.1rem;margin:0 0 6px;text-transform:uppercase;}
+  .band p{margin:0;color:rgba(255,255,255,.9);}
+
+  footer{background:var(--steel);color:#93a2b3;padding:52px 0 34px;font-size:.9rem;}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;margin-bottom:34px;}
+  footer h4{font-family:"Barlow Condensed";font-size:1.1rem;color:#fff;text-transform:uppercase;letter-spacing:.04em;margin:0 0 13px;}
+  footer a{color:#c3cedb;text-decoration:none;}
+  footer a:hover{color:var(--accent-2);}
+  footer ul{list-style:none;padding:0;margin:0;}
+  footer li{margin-bottom:8px;}
+  .fbot{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;}
+  .demo-note{background:#fff8e1;border:1px solid #f0d999;border-radius:10px;padding:13px 16px;font-size:.86rem;margin:0 0 26px;color:#6b5410;}
+  .mobile-cta{display:none;}
+
+  @media (max-width:980px){
+    .hero-in{grid-template-columns:1fr;gap:34px;padding:52px 22px 56px;}
+    .hero h1{font-size:2.6rem;}
+    .split,.info{grid-template-columns:1fr;gap:30px;}
+    .fgrid{grid-template-columns:1fr 1fr;}
+    nav{display:none;}
+    .menu-btn{display:block;}
+  }
+  @media (max-width:640px){
+    .hero h1{font-size:2.1rem;}
+    .sec-head h2{font-size:1.8rem;}
+    section{padding:52px 0;}
+    .bar{gap:10px;}
+    .tel{font-size:.95rem;}
+    .bar-cta .btn{display:none;}
+    .topbar .wrap{font-size:.78rem;}
+    .fgrid{grid-template-columns:1fr;gap:24px;}
+    .brand-hide{display:none;}
+    .mobile-cta{display:block;}
+  }
 </style>
 </head>
 <body>
 
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="dot">●</span> Family owned in Tampa since 1991 · All makes &amp; models</span>
+    <span>Mon–Fri <b>8:00 AM – 5:00 PM</b> · 8767 N 50th St</span>
+  </div>
+</div>
+
 <header>
   <div class="wrap bar">
-    <div class="brand">Mike's Garage &amp; Auto Repair<small>Tampa, FL · Since 1991</small></div>
+    <a class="logo" href="#top">
+      <span class="logo-mark">MG</span>
+      <span class="logo-txt">Mike's Garage<small>Auto Repair · Tampa</small></span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
     <div class="bar-cta">
-      <a class="phone" href="tel:+18139885689">(813) 988-5689</a>
-      <a class="btn" href="#contact">Request an appointment</a>
+      <a class="tel" href="tel:+18139885689">(813) 988-5689</a>
+      <a class="btn" href="#quote">Book a repair</a>
+      <button class="menu-btn" aria-label="Menu">☰</button>
     </div>
   </div>
 </header>
 
-<div class="hero">
-  <div class="wrap hero-grid">
+<div class="hero" id="top">
+  <div class="wrap hero-in">
     <div>
-      <h1>Honest auto repair in Tampa for over 30 years</h1>
-      <p class="lead">Family owned and operated since 1991. We fix all makes and models, and we specialise in electrical problems that other shops send away. Bring it to 8767 N 50th St, or call and we'll tell you straight what it needs.</p>
+      <p class="eyebrow">Tampa · Temple Terrace · USF · New Tampa</p>
+      <h1>Honest auto repair<br>for over <em>30 years</em></h1>
+      <p class="lead">Family owned and operated since 1991. We repair all makes and models, and we specialise in the electrical faults other shops send away. You'll get a straight diagnosis and a price before we start.</p>
       <div class="hero-actions">
-        <a class="btn" href="tel:+18139885689">Call (813) 988-5689</a>
-        <a class="btn ghost" href="#services">See what we fix</a>
+        <a class="btn" href="tel:+18139885689">📞 Call (813) 988-5689</a>
+        <a class="btn ghost" href="#quote">Request a quote</a>
+      </div>
+      <div class="trust">
+        <div><b>30+</b>Years in business</div>
+        <div><b>4.5</b>Google rating</div>
+        <div><b>148</b>Customer reviews</div>
+        <div><b>1991</b>Family owned since</div>
       </div>
     </div>
-    <div class="facts">
-      <h2>At a glance</h2>
-      <div class="fact"><span>Years in business</span><b>30+</b></div>
-      <div class="fact"><span>Established</span><b>1991</b></div>
-      <div class="fact"><span>Google rating</span><b>4.5 / 5</b></div>
-      <div class="fact"><span>Reviews</span><b>148</b></div>
-      <div class="fact"><span>Ownership</span><b>Family owned</b></div>
-      <div class="fact"><span>Specialty</span><b>Electrical</b></div>
+
+    <div class="quote" id="quote">
+      <div class="quote-in">
+        <h2>Get a quote</h2>
+        <p class="sub">Tell us what the car is doing. We'll come back today.</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('.btn').textContent='✓ Thanks — we will call you back';">
+          <div class="field"><label for="n">Your name</label><input id="n" name="name" placeholder="First and last" required></div>
+          <div class="field"><label for="p">Phone</label><input id="p" name="phone" type="tel" placeholder="(813) 000-0000" required></div>
+          <div class="field"><label for="v">Vehicle</label><input id="v" name="vehicle" placeholder="e.g. 2014 Honda Accord"></div>
+          <div class="field"><label for="s">What does it need?</label><textarea id="s" name="issue" placeholder="Noise when braking, check engine light, won't start…"></textarea></div>
+          <button class="btn" type="submit">Send my request</button>
+          <p class="fine">Or just call — we answer the phone.</p>
+        </form>
+      </div>
     </div>
   </div>
 </div>
 
-<section>
+<div class="strip">
   <div class="wrap">
-    <div class="demo-note">This is a sample homepage built for Mike's Garage by Digital Frame. It uses details from the public Google and Facebook listings. Nothing here is live until you approve it.</div>
-    <h2 class="sec" id="services">What we fix</h2>
-    <p class="sec-sub">All makes and models, foreign and domestic.</p>
-    <div class="services">
-      <div class="svc"><h3>Electrical &amp; diagnostics</h3><p>Our specialty. Intermittent faults, wiring, starters, alternators, batteries and check-engine lights that keep coming back.</p></div>
-      <div class="svc"><h3>Brakes &amp; suspension</h3><p>Pads, rotors, calipers, struts, shocks, and steering work, with the parts we'd put on our own cars.</p></div>
-      <div class="svc"><h3>Engine &amp; transmission</h3><p>From a tune-up to a rebuild. We diagnose first, so you know the cost before we start.</p></div>
-      <div class="svc"><h3>A/C &amp; cooling</h3><p>Recharge, leak detection, compressors and radiators, before the Florida summer gets serious.</p></div>
-      <div class="svc"><h3>Routine maintenance</h3><p>Oil changes, filters, belts, hoses and tyres. The small stuff that keeps the big repairs away.</p></div>
-      <div class="svc"><h3>Pre-purchase checks</h3><p>Buying used? We'll go over it first and tell you what you're really getting into.</p></div>
+    <div class="strip-item"><span class="ico">🔧</span><div><b>All makes &amp; models</b><span>Foreign and domestic</span></div></div>
+    <div class="strip-item"><span class="ico">⚡</span><div><b>Electrical specialists</b><span>Hard-to-find faults</span></div></div>
+    <div class="strip-item"><span class="ico">🚗</span><div><b>Walk-ins welcome</b><span>Call ahead for a bay</span></div></div>
+    <div class="strip-item"><span class="ico">🛠️</span><div><b>Repairs &amp; tyres</b><span>Everything in one place</span></div></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="demo-note">Sample site built for <b>Mike's Garage</b> by Digital Frame, using details from their public Google and Facebook listings. Preview only — not live, and not affiliated with the business.</div>
+    <div class="sec-head">
+      <p class="eyebrow">What we do</p>
+      <h2>Repairs done right the first time</h2>
+      <p>From a warning light to a full rebuild, we diagnose first and explain it in plain English before any work starts.</p>
+    </div>
+    <div class="svcs">
+      <div class="svc">
+        <div class="ico">⚡</div>
+        <h3>Electrical &amp; diagnostics</h3>
+        <p>Our speciality, and the reason other shops send cars to us.</p>
+        <ul><li>Intermittent faults &amp; wiring</li><li>Starters, alternators &amp; batteries</li><li>Check-engine light diagnosis</li></ul>
+      </div>
+      <div class="svc">
+        <div class="ico">🛑</div>
+        <h3>Brakes &amp; suspension</h3>
+        <p>Stopping power and ride quality, using parts we'd fit to our own cars.</p>
+        <ul><li>Pads, rotors &amp; calipers</li><li>Struts, shocks &amp; springs</li><li>Steering &amp; alignment checks</li></ul>
+      </div>
+      <div class="svc">
+        <div class="ico">⚙️</div>
+        <h3>Engine &amp; transmission</h3>
+        <p>A tune-up or a rebuild — diagnosed before we quote, not after.</p>
+        <ul><li>Tune-ups &amp; servicing</li><li>Timing belts &amp; water pumps</li><li>Engine &amp; transmission repair</li></ul>
+      </div>
+      <div class="svc">
+        <div class="ico">❄️</div>
+        <h3>A/C &amp; cooling</h3>
+        <p>Florida summers are brutal on a cooling system. We'll get it cold again.</p>
+        <ul><li>Recharge &amp; leak detection</li><li>Compressors &amp; condensers</li><li>Radiators &amp; thermostats</li></ul>
+      </div>
+      <div class="svc">
+        <div class="ico">🛢️</div>
+        <h3>Routine maintenance</h3>
+        <p>The small jobs that keep the expensive ones away.</p>
+        <ul><li>Oil, filters &amp; fluids</li><li>Belts, hoses &amp; batteries</li><li>Tyres &amp; rotations</li></ul>
+      </div>
+      <div class="svc">
+        <div class="ico">🔍</div>
+        <h3>Pre-purchase checks</h3>
+        <p>Buying used? We'll look it over first and tell you what you're taking on.</p>
+        <ul><li>Full mechanical inspection</li><li>Written summary of findings</li><li>Fleet &amp; small business checks</li></ul>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="why">
-  <div class="wrap">
-    <h2 class="sec">Why people keep coming back</h2>
-    <p class="sec-sub">What customers say in their own reviews, and how we work.</p>
-    <ul>
-      <li><b>Straight answers</b><span>We diagnose and explain before we touch anything, so you know what you're paying for.</span></li>
-      <li><b>No job too small</b><span>We'll happily fit you in for a noise nobody else can find.</span></li>
-      <li><b>Everything under one roof</b><span>Repairs, servicing and tyres, so you're not bounced between three shops.</span></li>
-      <li><b>Thirty years local</b><span>The same family has run this shop in Tampa since 1991.</span></li>
-    </ul>
+<section class="about" id="about">
+  <div class="wrap split">
+    <div class="photo">
+      <div class="cap"><b>The same family shop since 1991</b>8767 N 50th St, Tampa — off Busch Gardens and USF</div>
+    </div>
+    <div>
+      <p class="eyebrow">About us</p>
+      <h2 class="sec" style="font-size:2.35rem;text-transform:uppercase;margin:10px 0 14px;">Thirty years on the same street</h2>
+      <p style="color:var(--muted);margin:0 0 8px;">Mike's Garage has been fixing Tampa's cars since 1991. It's still family owned and operated, which is why customers describe it as the shop they can trust and the one they keep coming back to.</p>
+      <ul class="vals">
+        <li><span class="num">01</span><div><b>We diagnose before we quote</b><span>You hear what's wrong and what it costs before we pick up a tool.</span></div></li>
+        <li><span class="num">02</span><div><b>We service what others won't touch</b><span>Electrical gremlins and intermittent faults are our bread and butter.</span></div></li>
+        <li><span class="num">03</span><div><b>We treat the car like our own</b><span>From a 1964 GTO to a daily commuter, it gets the same care.</span></div></li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section>
+<section class="reviews" id="reviews">
   <div class="wrap">
-    <h2 class="sec">Visiting us</h2>
-    <p class="sec-sub">Off 50th Street, a few minutes from Busch Gardens and USF.</p>
-    <table>
-      <tr><th>Day</th><th>Hours</th></tr>
-      <tr><td>Monday to Friday</td><td>8:00 AM – 5:00 PM</td></tr>
-      <tr><td>Saturday</td><td>Closed</td></tr>
-      <tr><td>Sunday</td><td>Closed</td></tr>
-    </table>
+    <div class="sec-head">
+      <p class="eyebrow">Reviews</p>
+      <h2>What Tampa says</h2>
+      <p>Rated 4.5 from 148 Google reviews, with customers praising honest advice and fair pricing.</p>
+    </div>
+    <div class="rating-band">
+      <div class="big">4.5<span style="font-size:1.4rem;color:#8fa0b2;">/5</span></div>
+      <div class="meta"><div class="stars">★★★★☆</div>148 Google reviews · Tampa, FL</div>
+      <div class="meta" style="max-width:26rem;">Customers repeatedly mention the owner's knowledge, straight answers, and being able to squeeze the car in the same day.</div>
+    </div>
+    <div class="rev-grid">
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>“Finally, an honest mechanic a girl can trust! He delivered exactly what he promised. Which is rare in today's world.”</blockquote>
+        <div class="who"><b>Verified customer</b>Google review</div>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>“Mike and Liz are awesome. Always able to work us in. They service all my family's vehicles. Always reasonable and best service.”</blockquote>
+        <div class="who"><b>Long-time customer</b>Google review</div>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>“I don't have enough good things to say about this place. They had the car fixed within 15 minutes.”</blockquote>
+        <div class="who"><b>Verified customer</b>Google review</div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section id="contact" style="background:var(--bg); border-top:1px solid var(--line);">
+<section id="visit">
   <div class="wrap">
-    <h2 class="sec">Get a quote or book in</h2>
-    <p class="sec-sub">Calling is fastest. If you'd rather write, send us the details and we'll come back to you.</p>
-    <div class="contact-grid">
+    <div class="sec-head">
+      <p class="eyebrow">Find us</p>
+      <h2>Visit the shop</h2>
+      <p>Off 50th Street, a few minutes from Busch Gardens and the USF campus.</p>
+    </div>
+    <div class="info">
+      <div class="card">
+        <span class="open-now"><i></i> Open weekdays 8 – 5</span>
+        <h3>Opening hours</h3>
+        <table class="hours">
+          <tr><td>Monday</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr><td>Tuesday</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr><td>Wednesday</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr><td>Thursday</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr><td>Friday</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr><td>Saturday</td><td class="closed">Closed</td></tr>
+          <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+        </table>
+      </div>
+      <div class="map">
+        <iframe title="Map to Mike's Garage" loading="lazy" src="https://www.google.com/maps?q=8767+N+50th+St,+Tampa,+FL+33617&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <div>
+      <h2>Car trouble? Let's look at it.</h2>
+      <p>Call the shop or send a request and we'll get you booked in.</p>
+    </div>
+    <a class="btn dark" href="tel:+18139885689">📞 (813) 988-5689</a>
+  </div>
+</div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Contact</p>
+      <h2>Talk to us</h2>
+      <p>Calling is fastest. We're happy to talk through a problem before you book anything.</p>
+    </div>
+    <div class="cgrid">
       <div class="cbox">
-        <p><b>Phone</b><br><a href="tel:+18139885689">(813) 988-5689</a></p>
-        <p><b>Address</b><br>8767 N 50th St, Tampa, FL 33617</p>
-        <p><b>Email</b><br><a href="mailto:mgarage@tampabay.rr.com">mgarage@tampabay.rr.com</a></p>
+        <div class="ico">📞</div>
+        <b>Phone</b>
+        <a href="tel:+18139885689">(813) 988-5689</a>
       </div>
       <div class="cbox">
-        <p><b>Serving</b><br>Tampa, Temple Terrace, USF, Busch Gardens, New Tampa and the surrounding areas.</p>
-        <p><b>Appointments</b><br>Walk-ins welcome. Call ahead and we'll have a bay ready.</p>
+        <div class="ico">📍</div>
+        <b>Address</b>
+        <p>8767 N 50th St<br>Tampa, FL 33617</p>
+      </div>
+      <div class="cbox">
+        <div class="ico">✉️</div>
+        <b>Email</b>
+        <a href="mailto:mgarage@tampabay.rr.com">mgarage@tampabay.rr.com</a>
+      </div>
+      <div class="cbox">
+        <div class="ico">🧭</div>
+        <b>Service area</b>
+        <p>Tampa, Temple Terrace, USF, Busch Gardens, New Tampa</p>
       </div>
     </div>
   </div>
@@ -151,10 +444,56 @@
 
 <footer>
   <div class="wrap">
-    <p><b>Mike's Garage &amp; Auto Repair</b> · 8767 N 50th St, Tampa, FL 33617 · (813) 988-5689</p>
-    <p>Sample homepage designed by Digital Frame. All business details are taken from the public Google and Facebook listings. Not affiliated with or endorsed by Mike's Garage.</p>
+    <div class="fgrid">
+      <div>
+        <h4>Mike's Garage &amp; Auto Repair</h4>
+        <p style="margin:0 0 10px;">Family owned auto repair in Tampa since 1991. All makes and models, with a speciality in electrical diagnostics.</p>
+        <p style="margin:0;">8767 N 50th St, Tampa, FL 33617</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Electrical &amp; diagnostics</a></li>
+          <li><a href="#services">Brakes &amp; suspension</a></li>
+          <li><a href="#services">Engine &amp; transmission</a></li>
+          <li><a href="#services">A/C &amp; cooling</a></li>
+          <li><a href="#services">Pre-purchase checks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+18139885689">(813) 988-5689</a></li>
+          <li><a href="mailto:mgarage@tampabay.rr.com">mgarage@tampabay.rr.com</a></li>
+          <li>Mon–Fri, 8:00 AM – 5:00 PM</li>
+          <li>Closed weekends</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>Sample site designed by <b style="color:#fff;">Digital Frame</b> · Tampa, FL</span>
+      <span>Preview only. Details taken from public listings. Not affiliated with or endorsed by Mike's Garage.</span>
+    </div>
   </div>
 </footer>
+
+<a class="mobile-cta btn" href="tel:+18139885689" style="position:fixed;left:16px;right:16px;bottom:16px;z-index:50;text-align:center;box-shadow:0 8px 26px rgba(0,0,0,.32);">📞 Call the shop</a>
+
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var t=document.querySelector(a.getAttribute('href'));
+      if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+    });
+  });
+  var obs=new IntersectionObserver(function(es){
+    es.forEach(function(en){ if(en.isIntersecting){ en.target.style.opacity=1; en.target.style.transform='translateY(0)'; } });
+  },{threshold:.12});
+  document.querySelectorAll('.svc,.rev,.card,.cbox,.strip-item').forEach(function(el){
+    el.style.opacity=0; el.style.transform='translateY(16px)'; el.style.transition='opacity .5s ease, transform .5s ease';
+    obs.observe(el);
+  });
+</script>
 
 </body>
 </html>
