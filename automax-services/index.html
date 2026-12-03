@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automax Services — Auto Repair &amp; Tyres, Plant City FL</title>
+<meta name="description" content="Family owned auto repair and tyre shop in Plant City since 2022. Brakes, diagnostics, tyres, engine and transmission. Call (813) 441-4477.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#0b1220;--ink-2:#182236;--muted:#59657a;--line:#e2e7ef;--line-2:#c9d2df;--accent:#1d4ed8;--accent-2:#4f83ff;--accent-dark:#1739a8;--steel:#0a1220;--bg:#f3f6fc;--white:#fff;--radius:14px;--shadow:0 1px 2px rgba(11,18,32,.06),0 8px 24px rgba(11,18,32,.07);}
+  *{box-sizing:border-box;}html{scroll-behavior:smooth;}
+  body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px;}
+  .eyebrow{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);}
+  .topbar{background:var(--steel);color:#c4cee0;font-size:.83rem;}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 22px;flex-wrap:wrap;}
+  .topbar b{color:#fff;}.topbar .dot{color:var(--accent-2);}
+  header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 22px;}
+  .logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);}
+  .logo-mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));display:grid;place-items:center;color:#fff;font-family:"Barlow Condensed";font-weight:700;font-size:1.3rem;flex:none;}
+  .logo-txt{font-family:"Barlow Condensed";font-weight:700;font-size:1.28rem;line-height:1.05;}
+  .logo-txt small{display:block;font-family:Inter;font-weight:500;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  nav{display:flex;gap:22px;align-items:center;}
+  nav a{color:var(--ink-2);text-decoration:none;font-size:.93rem;font-weight:500;}
+  nav a:hover{color:var(--accent);}
+  .bar-cta{display:flex;align-items:center;gap:14px;}
+  .tel{font-weight:700;color:var(--ink);text-decoration:none;font-size:1.02rem;white-space:nowrap;}
+  .tel:hover{color:var(--accent);}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-weight:600;font-size:.95rem;border:none;cursor:pointer;box-shadow:0 4px 14px rgba(29,78,216,.26);transition:.18s;}
+  .btn:hover{background:var(--accent-dark);transform:translateY(-1px);}
+  .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45);box-shadow:none;}
+  .btn.ghost:hover{background:rgba(255,255,255,.1);border-color:#fff;}
+  .btn.dark{background:var(--ink);box-shadow:none;}.btn.dark:hover{background:#000;}
+  .menu-btn{display:none;background:none;border:1px solid var(--line-2);border-radius:9px;padding:9px 12px;font-size:1.1rem;cursor:pointer;}
+  .hero{position:relative;background:var(--steel);color:#fff;overflow:hidden;}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 420px at 88% -10%,rgba(29,78,216,.46),transparent 62%),radial-gradient(700px 400px at 8% 110%,rgba(79,131,255,.2),transparent 60%),linear-gradient(180deg,#0a1220,#111d33);}
+  .hero::after{content:"";position:absolute;inset:0;opacity:.30;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 70% at 50% 40%,#000 30%,transparent 100%);}
+  .hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:74px 22px 78px;}
+  .hero h1{font-size:3.45rem;line-height:1.04;margin:16px 0 18px;font-weight:700;text-transform:uppercase;}
+  .hero h1 em{font-style:normal;color:var(--accent-2);}
+  .hero p.lead{font-family:Inter;font-size:1.09rem;color:#c4cee0;max-width:36rem;margin:0 0 30px;line-height:1.65;}
+  .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:30px;}
+  .trust{display:flex;gap:26px;flex-wrap:wrap;padding-top:26px;border-top:1px solid rgba(255,255,255,.14);}
+  .trust div{font-size:.86rem;color:#a6b2c8;}
+  .trust b{display:block;font-family:"Barlow Condensed";font-size:1.6rem;color:#fff;font-weight:700;line-height:1.1;}
+  .quote{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:8px;backdrop-filter:blur(6px);box-shadow:0 24px 60px rgba(0,0,0,.35);}
+  .quote-in{background:#fff;border-radius:13px;padding:24px;color:var(--ink);}
+  .quote h2{font-size:1.4rem;margin:0 0 4px;text-transform:uppercase;}
+  .quote .sub{font-size:.88rem;color:var(--muted);margin:0 0 18px;}
+  .field{margin-bottom:12px;}
+  .field label{display:block;font-size:.79rem;font-weight:600;color:var(--ink-2);margin-bottom:5px;}
+  .field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid var(--line-2);border-radius:9px;font:inherit;font-size:.93rem;background:#fbfcff;color:var(--ink);}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(29,78,216,.3);border-color:var(--accent);}
+  .field textarea{resize:vertical;min-height:74px;}
+  .quote .btn{width:100%;text-align:center;}
+  .quote .fine{font-size:.75rem;color:var(--muted);margin:11px 0 0;text-align:center;}
+  .offers{background:var(--bg);border-bottom:1px solid var(--line);padding:30px 0;}
+  .offers .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;}
+  .offer{background:#fff;border:1px solid var(--line-2);border-left:4px solid var(--accent);border-radius:12px;padding:18px 20px;box-shadow:var(--shadow);}
+  .offer b{display:block;font-family:"Barlow Condensed";font-size:1.3rem;text-transform:uppercase;letter-spacing:.02em;margin-bottom:4px;}
+  .offer span{font-size:.93rem;color:var(--muted);}
+  .strip{background:#fff;border-bottom:1px solid var(--line);}
+  .strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:2px;padding:0 22px;}
+  .strip-item{display:flex;gap:11px;align-items:flex-start;padding:20px 6px;}
+  .strip-item .ico{width:34px;height:34px;border-radius:9px;background:var(--bg);border:1px solid var(--line-2);display:grid;place-items:center;font-size:1rem;flex:none;}
+  .strip-item b{display:block;font-size:.93rem;}
+  .strip-item span{font-size:.83rem;color:var(--muted);}
+  section{padding:74px 0;}
+  .sec-head{max-width:620px;margin-bottom:34px;}
+  .sec-head h2{font-size:2.35rem;margin:10px 0 10px;text-transform:uppercase;line-height:1.08;}
+  .sec-head p{color:var(--muted);margin:0;font-size:1.02rem;}
+  .svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(288px,1fr));gap:20px;}
+  .svc{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:#fff;transition:.2s;position:relative;overflow:hidden;}
+  .svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:.25s;}
+  .svc:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:var(--line-2);}
+  .svc:hover::before{transform:scaleY(1);}
+  .svc .ico{width:46px;height:46px;border-radius:11px;background:linear-gradient(135deg,rgba(29,78,216,.13),rgba(29,78,216,.05));display:grid;place-items:center;font-size:1.35rem;margin-bottom:16px;}
+  .svc h3{font-size:1.35rem;margin:0 0 8px;text-transform:uppercase;}
+  .svc p{margin:0 0 14px;color:var(--muted);font-size:.94rem;}
+  .svc ul{margin:0;padding:0;list-style:none;font-size:.88rem;color:var(--ink-2);}
+  .svc li{padding-left:19px;position:relative;margin-bottom:5px;}
+  .svc li::before{content:"\2713";position:absolute;left:0;color:var(--accent);font-weight:700;}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;}
+  .about{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .photo{border-radius:16px;overflow:hidden;border:1px solid var(--line-2);background:var(--steel);aspect-ratio:4/3;position:relative;box-shadow:var(--shadow);}
+  .photo::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px),radial-gradient(420px 260px at 70% 10%,rgba(29,78,216,.42),transparent 65%),linear-gradient(160deg,#16233c,#0a1220);}
+  .photo .cap{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;background:linear-gradient(transparent,rgba(6,12,24,.88));color:#fff;font-size:.86rem;}
+  .photo .cap b{font-family:"Barlow Condensed";font-size:1.15rem;display:block;text-transform:uppercase;letter-spacing:.03em;}
+  .vals{list-style:none;padding:0;margin:0;}
+  .vals li{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line-2);}
+  .vals li:last-child{border-bottom:none;}
+  .vals .num{font-family:"Barlow Condensed";font-weight:700;font-size:1.5rem;color:var(--accent);line-height:1;min-width:34px;}
+  .vals b{display:block;font-size:1rem;}
+  .vals span{font-size:.92rem;color:var(--muted);}
+  .reviews{background:var(--steel);color:#fff;}
+  .reviews .sec-head h2{color:#fff;}
+  .reviews .sec-head p{color:#a6b2c8;}
+  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
+  .rev{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:var(--radius);padding:24px;}
+  .stars{color:#ffb020;font-size:1rem;letter-spacing:2px;margin-bottom:12px;}
+  .rev blockquote{margin:0 0 16px;font-size:.98rem;color:#dfe5f2;line-height:1.62;}
+  .rev .who{font-size:.85rem;color:#8a99b5;border-top:1px solid rgba(255,255,255,.12);padding-top:13px;}
+  .rev .who b{color:#fff;display:block;}
+  .rating-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:var(--radius);padding:22px 26px;margin-bottom:34px;}
+  .rating-band .big{font-family:"Barlow Condensed";font-size:3.1rem;font-weight:700;line-height:1;}
+  .rating-band .meta{font-size:.9rem;color:#a6b2c8;}
+  .info{display:grid;grid-template-columns:1fr 1.25fr;gap:30px;}
+  .card{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:#fff;}
+  .card h3{font-size:1.3rem;margin:0 0 16px;text-transform:uppercase;}
+  table.hours{width:100%;border-collapse:collapse;font-size:.94rem;}
+  table.hours td{padding:9px 0;border-bottom:1px solid var(--line);}
+  table.hours td:last-child{text-align:right;font-weight:600;}
+  table.hours tr:last-child td{border-bottom:none;}
+  .closed{color:var(--muted);font-weight:500 !important;}
+  .open-now{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:600;background:rgba(22,163,74,.1);color:#15803d;padding:4px 10px;border-radius:999px;margin-bottom:14px;}
+  .open-now i{width:7px;height:7px;border-radius:50%;background:#16a34a;display:block;}
+  .map{border:1px solid var(--line-2);border-radius:var(--radius);overflow:hidden;min-height:330px;position:relative;background:#e6ebf5;}
+  .map iframe{width:100%;height:100%;border:0;position:absolute;inset:0;}
+  .contact{background:var(--bg);border-top:1px solid var(--line);}
+  .cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:30px;}
+  .cbox{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
+  .cbox .ico{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,rgba(29,78,216,.13),rgba(29,78,216,.05));display:grid;place-items:center;font-size:1.2rem;margin-bottom:14px;}
+  .cbox b{display:block;font-size:.79rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:6px;}
+  .cbox a{color:var(--ink);text-decoration:none;font-weight:600;font-size:1.04rem;word-break:break-word;}
+  .cbox a:hover{color:var(--accent);}
+  .cbox p{margin:0;font-size:.95rem;color:var(--muted);}
+  .band{background:linear-gradient(120deg,var(--accent),var(--accent-dark));color:#fff;padding:52px 0;}
+  .band .wrap{display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;}
+  .band h2{font-size:2.1rem;margin:0 0 6px;text-transform:uppercase;}
+  .band p{margin:0;color:rgba(255,255,255,.9);}
+  .social{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
+  .social a{display:inline-block;background:var(--bg);border:1px solid var(--line-2);border-radius:8px;padding:7px 13px;font-size:.85rem;color:var(--ink-2);text-decoration:none;font-weight:500;}
+  .social a:hover{border-color:var(--accent);color:var(--accent);}
+  footer{background:var(--steel);color:#8d9bb3;padding:52px 0 34px;font-size:.9rem;}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;margin-bottom:34px;}
+  footer h4{font-family:"Barlow Condensed";font-size:1.1rem;color:#fff;text-transform:uppercase;letter-spacing:.04em;margin:0 0 13px;}
+  footer a{color:#c4cee0;text-decoration:none;}footer a:hover{color:var(--accent-2);}
+  footer ul{list-style:none;padding:0;margin:0;}footer li{margin-bottom:8px;}
+  .fbot{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;}
+  .demo-note{background:#fff8e1;border:1px solid #f0d999;border-radius:10px;padding:13px 16px;font-size:.86rem;margin:0 0 26px;color:#6b5410;}
+  .mobile-cta{display:none;}
+  @media (max-width:980px){.hero-in{grid-template-columns:1fr;gap:34px;padding:52px 22px 56px;}.hero h1{font-size:2.55rem;}.split,.info{grid-template-columns:1fr;gap:30px;}.fgrid{grid-template-columns:1fr 1fr;}nav{display:none;}.menu-btn{display:block;}}
+  @media (max-width:640px){.hero h1{font-size:2.05rem;}.sec-head h2{font-size:1.8rem;}section{padding:52px 0;}.bar{gap:10px;}.tel{font-size:.95rem;}.bar-cta .btn{display:none;}.topbar .wrap{font-size:.78rem;}.fgrid{grid-template-columns:1fr;gap:24px;}.mobile-cta{display:block;}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="dot">●</span> Auto repair &amp; tyres · Plant City, FL</span>
+    <span>Mon–Sat <b>9:00 AM – 6:00 PM</b> · 310 N Collins St</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark">AM</span>
+      <span class="logo-txt">Automax Services<small>Repair &amp; Tyres · Plant City</small></span>
+    </a>
+    <nav>
+      <a href="#offers">Offers</a>
+      <a href="#services">Services</a>
+      <a href="#about">About us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="bar-cta">
+      <a class="tel" href="tel:+18134414477">(813) 441-4477</a>
+      <a class="btn" href="#quote">Free estimate</a>
+      <button class="menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <p class="eyebrow">Walk-ins welcome · No appointment needed</p>
+      <h1>Auto repair and tyres,<br><em>everything in one place</em></h1>
+      <p class="lead">A family owned repair shop and tyre shop in Plant City. Brakes, diagnostics, suspension, tyres and general maintenance — priced up front, with most cars done the same day.</p>
+      <div class="hero-actions">
+        <a class="btn" href="tel:+18134414477">📞 Call (813) 441-4477</a>
+        <a class="btn ghost" href="#quote">Book a free estimate</a>
+      </div>
+      <div class="trust">
+        <div><b>200+</b>Google reviews</div>
+        <div><b>2022</b>Family owned since</div>
+        <div><b>Same day</b>Most repairs</div>
+        <div><b>6 days</b>Open Mon–Sat</div>
+      </div>
+    </div>
+
+    <div class="quote" id="quote">
+      <div class="quote-in">
+        <h2>Free estimate</h2>
+        <p class="sub">Call or text, or send the details and we'll come back to you.</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('.btn').textContent='✓ Thanks — we will be in touch';">
+          <div class="field"><label for="n">Your name</label><input id="n" placeholder="First and last" required></div>
+          <div class="field"><label for="p">Phone or text</label><input id="p" type="tel" placeholder="(813) 000-0000" required></div>
+          <div class="field"><label for="v">Vehicle</label><input id="v" placeholder="e.g. 2019 Toyota Camry"></div>
+          <div class="field"><label for="s">What do you need?</label><textarea id="s" placeholder="Brakes, tyres, diagnostic, service…"></textarea></div>
+          <button class="btn" type="submit">Send my request</button>
+          <p class="fine">Walk-ins welcome — no appointment needed.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="offers" id="offers">
+  <div class="wrap">
+    <div class="offer"><b>Buy 4 new tyres</b><span>Get a free wheel alignment or a free oil change — your choice.</span></div>
+    <div class="offer"><b>Brake service — $330</b><span>Front or rear brakes, including a 2-year warranty. Most vehicles included.</span></div>
+    <div class="offer"><b>Diagnostic — $50</b><span>Or free when you complete the repair with us.</span></div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="strip-item"><span class="ico">🛞</span><div><b>Tyres &amp; fitting</b><span>New and used</span></div></div>
+    <div class="strip-item"><span class="ico">🛑</span><div><b>Brakes</b><span>2-year warranty on service</span></div></div>
+    <div class="strip-item"><span class="ico">🔎</span><div><b>Diagnostics</b><span>Mechanical &amp; electrical</span></div></div>
+    <div class="strip-item"><span class="ico">🚗</span><div><b>Walk-ins</b><span>No appointment needed</span></div></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="demo-note">Sample site built for <b>Automax Services</b> by Digital Frame, using details from their public Google and Facebook listings. Preview only — not live, and not affiliated with the business.</div>
+    <div class="sec-head">
+      <p class="eyebrow">What we do</p>
+      <h2>Six things we do every day</h2>
+      <p>Import or domestic, car or truck — if we can't help, we'll say so and point you somewhere that can.</p>
+    </div>
+    <div class="svcs">
+      <div class="svc">
+        <div class="ico">🛑</div>
+        <h3>Brakes &amp; suspension</h3>
+        <p>Pads, rotors, lines and the suspension work that keeps the car straight.</p>
+        <ul><li>Pads &amp; rotors</li><li>Brake fluid service</li><li>Suspension &amp; steering</li></ul>
+      </div>
+      <div class="svc">
+        <div class="ico">🔎</div>
+        <h3>Diagnostics</h3>
+        <p>Mechanical and electrical fault finding, with the price agreed before work starts.</p>
+        <ul><li>Engine &amp; warning lights</li><li>Electrical faults</li><li>Pre-repair assessment</li></ul>
+      </div>
+      <div class="svc">
+        <div class="ico">🛞</div>
+        <h3>Tyres</h3>
+        <p>New and used tyres fitted while you wait, plus alignment to stop uneven wear.</p>
+        <ul><li>New &amp; used tyres</li><li>Fitting &amp; balancing</li><li>Wheel alignment</li></ul>
+      </div>
+      <div class="svc">
+        <div class="ico">⚙️</div>
+        <h3>Engine &amp; transmission</h3>
+        <p>From a minor repair to major work, explained in plain terms.</p>
+        <ul><li>Engine repair</li><li>Transmission service</li><li>Clutch &amp; drivetrain</li></ul>
+      </div>
+      <div class="svc">
+        <div class="ico">❄️</div>
+        <h3>A/C service</h3>
+        <p>Keep the air cold, especially in a Florida summer.</p>
+        <ul><li>A/C diagnostics</li><li>Recharge &amp; leaks</li><li>Compressor repair</li></ul>
+      </div>
+      <div class="svc">
+        <div class="ico">🛢️</div>
+        <h3>General maintenance</h3>
+        <p>The routine work that keeps bigger bills off the horizon.</p>
+        <ul><li>Oil &amp; filter changes</li><li>Fluids &amp; belts</li><li>Preventive checks</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap split">
+    <div class="photo">
+      <div class="cap"><b>Family owned in Plant City since 2022</b>310 N Collins St — near Baker Street</div>
+    </div>
+    <div>
+      <p class="eyebrow">About us</p>
+      <h2 class="sec" style="font-size:2.35rem;text-transform:uppercase;margin:10px 0 14px;">Fast turnaround, honest pricing</h2>
+      <p style="color:var(--muted);margin:0 0 8px;">Automax Services opened on Collins Street in 2022 as a family owned repair and tyre shop. The reviews point at the same few things: quick turnaround, fair prices, and repairs that come with a warranty.</p>
+      <ul class="vals">
+        <li><span class="num">01</span><div><b>No appointment needed</b><span>Walk in during shop hours and we'll take a look.</span></div></li>
+        <li><span class="num">02</span><div><b>Warranty on repairs</b><span>Brake service carries a 2-year warranty, parts and labour.</span></div></li>
+        <li><span class="num">03</span><div><b>Priced before we start</b><span>You get the number up front, not a surprise at collection.</span></div></li>
+      </ul>
+      <div class="social">
+        <a href="https://www.instagram.com/automaxservices01/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/p/Automax-Services-LLC-100086728711059/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/@automaxservices01" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Reviews</p>
+      <h2>What customers say</h2>
+      <p>Around 200 reviews across Google and Birdeye, averaging close to 5 stars.</p>
+    </div>
+    <div class="rating-band">
+      <div class="big">~5.0<span style="font-size:1.4rem;color:#8a99b5;">/5</span></div>
+      <div class="meta"><div class="stars">★★★★★</div>About 200 reviews · Plant City, FL</div>
+      <div class="meta" style="max-width:26rem;">Customers mention fast turnaround, honest pricing and warranty-backed repairs.</div>
+    </div>
+    <div class="rev-grid">
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>“I wanted to thank you and your talented team. It's rare to find a reputable technician, much less an entire auto repair shop — and your honesty.”</blockquote>
+        <div class="who"><b>Yelp review</b>Automax Services</div>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>A family-owned and operated automotive repair shop, serving the Plant City community since 2022.</blockquote>
+        <div class="who"><b>Tire Rack installer profile</b>Automax Services</div>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>Brake service with a 2-year warranty, tyres, diagnostics and general repairs — most vehicles included, walk-ins welcome.</blockquote>
+        <div class="who"><b>Shop offer</b>Automax Services, posted publicly</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Find us</p>
+      <h2>Visit the shop</h2>
+      <p>On Collins Street, just off Baker Street in Plant City.</p>
+    </div>
+    <div class="info">
+      <div class="card">
+        <span class="open-now"><i></i> Open Monday to Saturday</span>
+        <h3>Opening hours</h3>
+        <table class="hours">
+          <tr><td>Monday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr><td>Tuesday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr><td>Wednesday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr><td>Thursday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr><td>Friday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr><td>Saturday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+        </table>
+      </div>
+      <div class="map">
+        <iframe title="Map to Automax Services" loading="lazy" src="https://www.google.com/maps?q=310+N+Collins+St,+Plant+City,+FL+33563&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <div>
+      <h2>Need a price today?</h2>
+      <p>Call or text and we'll tell you what the job involves.</p>
+    </div>
+    <a class="btn dark" href="tel:+18134414477">📞 (813) 441-4477</a>
+  </div>
+</div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Contact</p>
+      <h2>Talk to us</h2>
+      <p>Call or text during shop hours and we'll take it from there.</p>
+    </div>
+    <div class="cgrid">
+      <div class="cbox"><div class="ico">📞</div><b>Phone</b><a href="tel:+18134414477">(813) 441-4477</a></div>
+      <div class="cbox"><div class="ico">📍</div><b>Address</b><p>310 N Collins St<br>Plant City, FL 33563</p></div>
+      <div class="cbox"><div class="ico">✉️</div><b>Email</b><a href="mailto:automaxservicesllc@gmail.com">automaxservicesllc@gmail.com</a></div>
+      <div class="cbox"><div class="ico">🧭</div><b>Service area</b><p>Plant City and the surrounding area</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>Automax Services</h4>
+        <p style="margin:0 0 10px;">Family owned auto repair and tyre shop in Plant City since 2022. Walk-ins welcome, no appointment needed.</p>
+        <p style="margin:0;">310 N Collins St, Plant City, FL 33563</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Brakes &amp; suspension</a></li>
+          <li><a href="#services">Diagnostics</a></li>
+          <li><a href="#services">Tyres &amp; alignment</a></li>
+          <li><a href="#services">Engine &amp; transmission</a></li>
+          <li><a href="#services">A/C service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+18134414477">(813) 441-4477</a></li>
+          <li><a href="mailto:automaxservicesllc@gmail.com">automaxservicesllc@gmail.com</a></li>
+          <li>Mon–Sat, 9:00 AM – 6:00 PM</li>
+          <li>Closed Sundays</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>Sample site designed by <b style="color:#fff;">Digital Frame</b> · Tampa, FL</span>
+      <span>Preview only. Details taken from public listings. Not affiliated with or endorsed by Automax Services.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="mobile-cta btn" href="tel:+18134414477" style="position:fixed;left:16px;right:16px;bottom:16px;z-index:50;text-align:center;box-shadow:0 8px 26px rgba(0,0,0,.32);">📞 Call the shop</a>
+
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var t=document.querySelector(a.getAttribute('href'));
+      if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+    });
+  });
+  var obs=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.style.opacity=1;en.target.style.transform='translateY(0)';}});},{threshold:.12});
+  document.querySelectorAll('.svc,.rev,.card,.cbox,.strip-item,.offer').forEach(function(el){el.style.opacity=0;el.style.transform='translateY(16px)';el.style.transition='opacity .5s ease, transform .5s ease';obs.observe(el);});
+</script>
+</body>
+</html>
