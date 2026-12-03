@@ -1,0 +1,26 @@
+/* Hardin Diamond Cut — mown lawn scene (CSS-only, no photographs) */
+.scene{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.16);aspect-ratio:16/10;background:linear-gradient(180deg,#8fd0e8 0%,#bfe4f2 38%,#d9eef7 52%);box-shadow:0 24px 60px rgba(0,0,0,.28);}
+.scene .sky{position:absolute;inset:0;background:linear-gradient(180deg,#7fc7e3,#c8e8f4 55%,#e6f3f6 62%);}
+.scene .sun{position:absolute;right:12%;top:8%;width:70px;height:70px;border-radius:50%;background:radial-gradient(circle at 40% 38%,#fff6d8,#ffd34d 65%,rgba(255,211,77,0) 78%);box-shadow:0 0 60px rgba(255,214,90,.5);}
+.scene .hedge{position:absolute;left:0;right:0;top:38%;height:9%;background:linear-gradient(180deg,#3f7a3f,#2b5a2d);border-radius:6px 6px 2px 2px;}
+.scene .bed{position:absolute;left:0;right:0;top:46%;height:8%;background:linear-gradient(180deg,#6b4a33,#523venue);background:linear-gradient(180deg,#6b4a33,#4a3324);}
+.scene .lawn{position:absolute;left:0;right:0;top:53%;bottom:0;background:linear-gradient(180deg,#6cbf5f,#4f9f45 60%,#3f8237);}
+.scene .lawn::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(100deg,rgba(255,255,255,.09) 0 42px,rgba(0,0,0,.05) 42px 84px);opacity:.8;}
+.scene .stripe{position:absolute;top:0;bottom:0;width:9%;background:linear-gradient(90deg,rgba(0,0,0,.07),rgba(255,255,255,.05));transform:skewX(-14deg);}
+.scene .stripe:nth-child(1){left:8%;}
+.scene .stripe:nth-child(2){left:29%;}
+.scene .stripe:nth-child(3){left:52%;}
+.scene .stripe:nth-child(4){left:74%;}
+.scene .path{position:absolute;left:0;right:0;top:50%;height:7%;background:linear-gradient(180deg,#cfc7bc,#a89f92);clip-path:polygon(38% 0,62% 0,86% 100%,14% 100%);opacity:.95;}
+.scene .shrub{position:absolute;top:39%;width:52px;height:38px;border-radius:50% 50% 42% 42%;background:radial-gradient(circle at 38% 32%,#57a04d,#2f6b32 70%);box-shadow:0 6px 12px rgba(0,0,0,.18);}
+.scene .shrub.a{left:12%;}
+.scene .shrub.b{left:20%;top:40%;width:42px;height:32px;}
+.scene .shrub.c{right:16%;top:39%;width:58px;height:42px;}
+.scene .palm{position:absolute;right:9%;top:20%;width:6px;height:22%;background:linear-gradient(180deg,#7a6146,#5b4632);border-radius:3px;}
+.scene .palm::before{content:"";position:absolute;left:-42px;top:-16px;width:90px;height:40px;border-radius:50% 50% 0 0;background:radial-gradient(ellipse at 50% 100%,#3f8b3f,rgba(63,139,63,0) 72%);}
+.scene .mower{position:absolute;left:24%;bottom:12%;width:16%;height:14%;border-radius:6px;background:linear-gradient(180deg,#2f7d50,#1d5233);box-shadow:0 8px 16px rgba(0,0,0,.28);}
+.scene .mower::before{content:"";position:absolute;left:-8%;right:-8%;bottom:-16%;height:32%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#2b2b2b,#111);opacity:.85;}
+.scene .mower::after{content:"";position:absolute;right:6%;top:-46%;width:41%;height:52%;border-radius:3px;background:linear-gradient(180deg,#3f4750,#232a31);transform:rotate(12deg);}
+.scene .vignette{position:absolute;inset:0;background:radial-gradient(120% 95% at 50% 40%,transparent 55%,rgba(0,0,0,.22) 100%);}
+.scene .caption{position:absolute;left:0;right:0;bottom:0;padding:18px 22px;background:linear-gradient(transparent,rgba(12,26,16,.86));color:#fff;font-size:.86rem;}
+.scene .caption b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:1.2rem;text-transform:uppercase;letter-spacing:.03em;}
