@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="scene.css">
 <style>
   :root{
     --ink:#0d1117; --ink-2:#1a222d; --muted:#5c6b7a; --line:#e4e8ee; --line-2:#cdd5df;
@@ -89,10 +90,6 @@
   .svc li::before{content:"\2713";position:absolute;left:0;color:var(--accent);font-weight:700;}
   .split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;}
   .about{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
-  .photo{border-radius:16px;overflow:hidden;border:1px solid var(--line-2);background:var(--steel);aspect-ratio:4/3;position:relative;box-shadow:var(--shadow);}
-  .photo::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px),radial-gradient(420px 260px at 70% 10%,rgba(232,89,12,.30),transparent 65%),linear-gradient(160deg,#1a2431,#0e151d);}
-  .photo .cap{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;background:linear-gradient(transparent,rgba(8,12,17,.88));color:#fff;font-size:.86rem;}
-  .photo .cap b{font-family:"Barlow Condensed";font-size:1.15rem;display:block;text-transform:uppercase;letter-spacing:.03em;}
   .vals{list-style:none;padding:0;margin:0;}
   .vals li{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line-2);}
   .vals li:last-child{border-bottom:none;}
@@ -291,8 +288,18 @@
 
 <section class="about" id="about">
   <div class="wrap split">
-    <div class="photo">
-      <div class="cap"><b>The same family shop since 1991</b>8767 N 50th St, Tampa — off Busch Gardens and USF</div>
+    <div class="scene" role="img" aria-label="Illustration of an empty workshop bay with a two-post lift and a wall of tools">
+      <div class="wall"></div>
+      <div class="lamp"></div>
+      <div class="baydoor"></div>
+      <div class="toolwall"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="floor"></div>
+      <div class="hoist"><span class="post l"></span><span class="post r"></span><span class="arm"></span></div>
+      <div class="jack"></div>
+      <div class="drum a"></div>
+      <div class="drum b"></div>
+      <div class="vignette"></div>
+      <div class="caption"><b>The same family shop since 1991</b>8767 N 50th St, Tampa — off Busch Gardens and USF</div>
     </div>
     <div>
       <p class="eyebrow">About us</p>
