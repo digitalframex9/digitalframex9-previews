@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="scene.css">
 <style>
   :root{--ink:#101a24;--ink-2:#1c2a37;--muted:#5b6b7a;--line:#e3e9ef;--line-2:#cbd6e0;--accent:#0b6b3a;--accent-2:#2fa565;--accent-dark:#08532d;--steel:#0c1620;--bg:#f4f8f6;--white:#fff;--radius:14px;--shadow:0 1px 2px rgba(16,26,36,.06),0 8px 24px rgba(16,26,36,.07);}
   *{box-sizing:border-box;}html{scroll-behavior:smooth;}
@@ -81,10 +82,6 @@
   .svc li::before{content:"\2713";position:absolute;left:0;color:var(--accent);font-weight:700;}
   .split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;}
   .about{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
-  .photo{border-radius:16px;overflow:hidden;border:1px solid var(--line-2);background:var(--steel);aspect-ratio:4/3;position:relative;box-shadow:var(--shadow);}
-  .photo::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px),radial-gradient(420px 260px at 70% 10%,rgba(11,107,58,.38),transparent 65%),linear-gradient(160deg,#16242f,#0b141c);}
-  .photo .cap{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;background:linear-gradient(transparent,rgba(6,14,19,.88));color:#fff;font-size:.86rem;}
-  .photo .cap b{font-family:"Barlow Condensed";font-size:1.15rem;display:block;text-transform:uppercase;letter-spacing:.03em;}
   .vals{list-style:none;padding:0;margin:0;}
   .vals li{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line-2);}
   .vals li:last-child{border-bottom:none;}
@@ -264,8 +261,17 @@
 
 <section class="about" id="about">
   <div class="wrap split">
-    <div class="photo">
-      <div class="cap"><b>Downtown Plant City since 2023</b>203 E Baker St — at the corner of Baker and Palmer</div>
+    <div class="scene" role="img" aria-label="Illustration of stacked tyres and a parts rack in a tyre shop">
+      <div class="wall"></div>
+      <div class="lamp"></div>
+      <div class="shelf"></div>
+      <div class="rack"><i></i><i></i><i></i><i></i></div>
+      <div class="floor"></div>
+      <div class="tower a"><span class="tyre"></span><span class="tyre"></span><span class="tyre"></span><span class="tyre"></span></div>
+      <div class="tower b"><span class="tyre"></span><span class="tyre"></span><span class="tyre"></span><span class="tyre"></span><span class="tyre"></span></div>
+      <div class="toolbox"></div>
+      <div class="vignette"></div>
+      <div class="caption"><b>Downtown Plant City since 2023</b>203 E Baker St — at the corner of Baker and Palmer</div>
     </div>
     <div>
       <p class="eyebrow">About us</p>
