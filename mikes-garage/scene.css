@@ -1,0 +1,27 @@
+/* Mike's Garage — workshop bay scene (CSS-only, no photographs) */
+.scene{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.14);aspect-ratio:16/10;background:linear-gradient(170deg,#212b38 0%,#141b25 55%,#0d131b 100%);box-shadow:0 24px 60px rgba(0,0,0,.4);}
+.scene .lamp{position:absolute;left:18%;top:0;width:34%;height:48%;background:radial-gradient(ellipse at 50% 0%,rgba(255,196,120,.34),rgba(255,196,120,.06) 45%,transparent 70%);}
+.scene .wall{position:absolute;inset:0;opacity:.5;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:52px 26px;}
+.scene .floor{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.01)),repeating-linear-gradient(90deg,rgba(0,0,0,.22) 0 1px,transparent 1px 54px);border-top:1px solid rgba(255,255,255,.12);transform:perspective(420px) rotateX(46deg);transform-origin:bottom;}
+.scene .toolwall{position:absolute;right:6%;top:14%;width:30%;height:34%;border-radius:8px;background:linear-gradient(160deg,#2a3644,#1b242f);border:1px solid rgba(255,255,255,.13);box-shadow:inset 0 0 0 3px rgba(0,0,0,.25);}
+.scene .toolwall i{position:absolute;display:block;border-radius:2px;background:linear-gradient(180deg,#e8590c,#a8410a);}
+.scene .toolwall i:nth-child(1){left:9%;top:12%;width:6%;height:32%;}
+.scene .toolwall i:nth-child(2){left:19%;top:12%;width:6%;height:44%;}
+.scene .toolwall i:nth-child(3){left:29%;top:12%;width:6%;height:26%;}
+.scene .toolwall i:nth-child(4){left:39%;top:12%;width:6%;height:38%;}
+.scene .toolwall i:nth-child(5){left:56%;top:12%;width:11%;height:56%;background:linear-gradient(180deg,#8996a6,#5b6879);}
+.scene .toolwall i:nth-child(6){left:73%;top:12%;width:8%;height:34%;background:linear-gradient(180deg,#8996a6,#5b6879);}
+.scene .toolwall i:nth-child(7){left:9%;top:60%;width:34%;height:9%;background:linear-gradient(90deg,#3b4756,#243040);}
+.scene .toolwall i:nth-child(8){left:56%;top:62%;width:25%;height:8%;background:linear-gradient(90deg,#3b4756,#243040);}
+.scene .hoist{position:absolute;left:12%;bottom:16%;width:44%;height:34%;}
+.scene .hoist .post{position:absolute;bottom:0;width:6%;height:100%;background:linear-gradient(180deg,#5d6b7c,#2c3743);border-radius:2px;}
+.scene .hoist .post.l{left:0;}.scene .hoist .post.r{right:0;}
+.scene .hoist .arm{position:absolute;top:0;left:0;right:0;height:16%;background:linear-gradient(180deg,#6c7b8d,#39465a);border-radius:3px;}
+.scene .baydoor{position:absolute;left:0;right:0;bottom:30%;height:52%;background:linear-gradient(180deg,rgba(255,214,160,.12),transparent 60%);clip-path:polygon(0 0,100% 0,86% 100%,14% 100%);}
+.scene .drum{position:absolute;width:9%;height:22%;border-radius:6px/10px;background:linear-gradient(120deg,#d06a1a,#8b3f08);box-shadow:inset -3px 0 6px rgba(0,0,0,.35);}
+.scene .drum.a{left:66%;bottom:15%;}
+.scene .drum.b{left:78%;bottom:15%;height:19%;opacity:.9;}
+.scene .jack{position:absolute;left:32%;bottom:14%;width:8%;height:11%;background:linear-gradient(180deg,#7d8b9c,#39465a);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);}
+.scene .vignette{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%,transparent 40%,rgba(0,0,0,.5) 100%);}
+.scene .caption{position:absolute;left:0;right:0;bottom:0;padding:18px 22px;background:linear-gradient(transparent,rgba(6,10,16,.92));color:#fff;font-size:.86rem;}
+.scene .caption b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:1.2rem;text-transform:uppercase;letter-spacing:.03em;}
