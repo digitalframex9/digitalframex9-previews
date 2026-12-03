@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services — Mike's Garage &amp; Auto Repair, Tampa FL</title>
+<meta name="description" content="Electrical diagnostics, brakes, engine and transmission repair, A/C, routine maintenance and pre-purchase checks in Tampa. Family owned since 1991.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1117;--ink-2:#1a222d;--muted:#5c6b7a;--line:#e4e8ee;--line-2:#cdd5df;--accent:#e8590c;--accent-2:#ff7a2f;--accent-dark:#c2450a;--steel:#0f1720;--bg:#f6f8fa;--white:#fff;--radius:14px;--shadow:0 1px 2px rgba(13,17,23,.06),0 8px 24px rgba(13,17,23,.07);}
+*{box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Inter,sans-serif;}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px;}
+.eyebrow{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);}
+.topbar{background:var(--steel);color:#c9d3de;font-size:.83rem;}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 22px;flex-wrap:wrap;}
+.topbar b{color:#fff;}.topbar .dot{color:var(--accent-2);}
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 22px;}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);}
+.logo-mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));display:grid;place-items:center;color:#fff;font-family:"Barlow Condensed";font-weight:700;font-size:1.35rem;flex:none;}
+.logo-txt{font-family:"Barlow Condensed";font-weight:700;font-size:1.32rem;line-height:1.05;}
+.logo-txt small{display:block;font-family:Inter;font-weight:500;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+nav{display:flex;gap:22px;align-items:center;}
+nav a{color:var(--ink-2);text-decoration:none;font-size:.93rem;font-weight:500;}
+nav a:hover,nav a.on{color:var(--accent);}
+.bar-cta{display:flex;align-items:center;gap:14px;}
+.tel{font-weight:700;color:var(--ink);text-decoration:none;font-size:1.02rem;white-space:nowrap;}
+.tel:hover{color:var(--accent);}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-weight:600;font-size:.95rem;border:none;cursor:pointer;box-shadow:0 4px 14px rgba(232,89,12,.28);transition:.18s;}
+.btn:hover{background:var(--accent-dark);transform:translateY(-1px);}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45);box-shadow:none;}
+.btn.ghost:hover{background:rgba(255,255,255,.1);border-color:#fff;}
+.btn.dark{background:var(--ink);box-shadow:none;}.btn.dark:hover{background:#000;}
+.menu-btn{display:none;background:none;border:1px solid var(--line-2);border-radius:9px;padding:9px 12px;font-size:1.1rem;cursor:pointer;}
+.page-head{background:var(--steel);color:#fff;position:relative;overflow:hidden;}
+.page-head::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 340px at 85% -20%,rgba(232,89,12,.36),transparent 62%),radial-gradient(600px 320px at 5% 120%,rgba(29,78,216,.2),transparent 60%),linear-gradient(180deg,#0f1720,#131d29);}
+.page-head::after{content:"";position:absolute;inset:0;opacity:.28;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:56px 56px;}
+.page-head .wrap{position:relative;z-index:2;padding:60px 22px 62px;}
+.page-head h1{font-size:3.1rem;line-height:1.05;margin:14px 0 16px;text-transform:uppercase;font-weight:700;}
+.page-head h1 em{font-style:normal;color:var(--accent-2);}
+.page-head p{color:#c3cedb;max-width:44rem;margin:0;font-size:1.06rem;}
+.crumbs{font-size:.82rem;color:#8fa0b2;}.crumbs a{color:#c3cedb;text-decoration:none;}.crumbs a:hover{color:var(--accent-2);}
+section{padding:74px 0;}
+.sec-head{max-width:640px;margin-bottom:34px;}
+.sec-head h2{font-size:2.35rem;margin:10px 0 10px;text-transform:uppercase;line-height:1.08;}
+.sec-head p{color:var(--muted);margin:0;font-size:1.02rem;}
+.svc-full{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:22px;background:#fff;transition:.2s;}
+.svc-full:hover{box-shadow:var(--shadow);border-color:var(--line-2);}
+.svc-top{display:grid;grid-template-columns:auto 1fr;gap:20px;padding:26px 28px 8px;align-items:start;}
+.svc-top .ico{width:56px;height:56px;border-radius:13px;background:linear-gradient(135deg,rgba(232,89,12,.14),rgba(232,89,12,.05));display:grid;place-items:center;font-size:1.6rem;flex:none;}
+.svc-top h3{font-size:1.6rem;margin:0 0 6px;text-transform:uppercase;}
+.svc-top p{margin:0;color:var(--muted);font-size:.98rem;}
+.svc-body{display:grid;grid-template-columns:1fr 1fr;gap:10px 34px;padding:18px 28px 24px;}
+.svc-body ul{margin:0;padding:0;list-style:none;font-size:.94rem;color:var(--ink-2);}
+.svc-body li{padding-left:22px;position:relative;margin-bottom:9px;}
+.svc-body li::before{content:"\2713";position:absolute;left:0;color:var(--accent);font-weight:700;}
+.svc-body .note{grid-column:1/-1;font-size:.9rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:6px;}
+.why{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.why ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;}
+.why li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;}
+.why b{display:block;margin-bottom:6px;font-size:1.02rem;}
+.why span{color:var(--muted);font-size:.94rem;}
+.band{background:linear-gradient(120deg,var(--accent),var(--accent-dark));color:#fff;padding:52px 0;}
+.band .wrap{display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;}
+.band h2{font-size:2.1rem;margin:0 0 6px;text-transform:uppercase;}
+.band p{margin:0;color:rgba(255,255,255,.9);}
+footer{background:var(--steel);color:#93a2b3;padding:52px 0 34px;font-size:.9rem;}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;margin-bottom:34px;}
+footer h4{font-family:"Barlow Condensed";font-size:1.1rem;color:#fff;text-transform:uppercase;letter-spacing:.04em;margin:0 0 13px;}
+footer a{color:#c3cedb;text-decoration:none;}footer a:hover{color:var(--accent-2);}
+footer ul{list-style:none;padding:0;margin:0;}footer li{margin-bottom:8px;}
+.fbot{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;}
+.demo-note{background:#fff8e1;border:1px solid #f0d999;border-radius:10px;padding:13px 16px;font-size:.86rem;margin:0 0 26px;color:#6b5410;}
+.mobile-cta{display:none;}
+@media (max-width:980px){.page-head h1{font-size:2.4rem;}.svc-body{grid-template-columns:1fr;}.fgrid{grid-template-columns:1fr 1fr;}nav{display:none;}.menu-btn{display:block;}}
+@media (max-width:640px){.page-head h1{font-size:2rem;}.sec-head h2{font-size:1.8rem;}section{padding:52px 0;}.bar-cta .btn{display:none;}.fgrid{grid-template-columns:1fr;gap:24px;}.mobile-cta{display:block;}.svc-top{grid-template-columns:1fr;gap:12px;padding:22px 20px 6px;}.svc-body{padding:16px 20px 22px;}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span><span class="dot">●</span> Family owned in Tampa since 1991 · All makes &amp; models</span><span>Mon–Fri <b>8:00 AM – 5:00 PM</b> · 8767 N 50th St</span></div></div>
+<header><div class="wrap bar">
+<a class="logo" href="../"><span class="logo-mark">MG</span><span class="logo-txt">Mike's Garage<small>Auto Repair · Tampa</small></span></a>
+<nav><a href="../#services">Services</a><a href="../#about">About us</a><a href="../#reviews">Reviews</a><a href="../#visit">Visit</a><a href="../contact/">Contact</a></nav>
+<div class="bar-cta"><a class="tel" href="tel:+18139885689">(813) 988-5689</a><a class="btn" href="../contact/">Book a repair</a><button class="menu-btn" aria-label="Menu">☰</button></div>
+</div></header>
+
+<div class="page-head"><div class="wrap">
+<p class="crumbs"><a href="../">Home</a> / Services</p>
+<h1>Everything we fix, <em>in one place</em></h1>
+<p>Mechanical, electrical and everything in between. We diagnose first, explain what we find in plain English, and give you the price before we start work.</p>
+</div></div>
+
+<section>
+<div class="wrap">
+<div class="demo-note">Sample site built for <b>Mike's Garage</b> by Digital Frame, using details from their public Google and Facebook listings. Preview only — not live, and not affiliated with the business.</div>
+<div class="sec-head"><p class="eyebrow">Our services</p><h2>Six things we do well</h2><p>If it isn't listed, call and ask. Chances are we've done it before.</p></div>
+
+<div class="svc-full"><div class="svc-top"><span class="ico">⚡</span><div><h3>Electrical &amp; diagnostics</h3><p>Our speciality, and the reason other shops send cars our way.</p></div></div>
+<div class="svc-body"><ul><li>Intermittent and no-start faults</li><li>Wiring and connector repair</li><li>Starter and alternator replacement</li><li>Battery testing and replacement</li><li>Check-engine and warning-light diagnosis</li><li>Parasitic drain tracing</li></ul>
+<div class="note">Electrical gremlins are the hardest faults to find and the easiest to get wrong. This is where a shop that does the diagnosis properly saves you money.</div></div></div>
+
+<div class="svc-full"><div class="svc-top"><span class="ico">🛑</span><div><h3>Brakes &amp; suspension</h3><p>Stopping power and ride quality, with parts we'd fit to our own cars.</p></div></div>
+<div class="svc-body"><ul><li>Pads and rotors</li><li>Calipers and brake lines</li><li>Brake fluid service</li><li>Struts, shocks and springs</li><li>Control arms and bushings</li><li>Steering and alignment checks</li></ul>
+<div class="note">Noises, a soft pedal or a car that wanders are all worth a look before they turn into something bigger.</div></div></div>
+
+<div class="svc-full"><div class="svc-top"><span class="ico">⚙️</span><div><h3>Engine &amp; transmission</h3><p>From a tune-up to a rebuild — diagnosed and quoted before we start.</p></div></div>
+<div class="svc-body"><ul><li>Diagnostics and fault tracing</li><li>Tune-ups and servicing</li><li>Timing belts and water pumps</li><li>Head gasket and engine repair</li><li>Transmission service and repair</li><li>Clutch work</li></ul>
+<div class="note">We'll tell you when a repair is worth doing and when it isn't. That's a conversation most people appreciate.</div></div></div>
+
+<div class="svc-full"><div class="svc-top"><span class="ico">❄️</span><div><h3>A/C &amp; cooling</h3><p>Florida summers are brutal on a cooling system. We'll get it cold again.</p></div></div>
+<div class="svc-body"><ul><li>A/C recharge and performance test</li><li>Leak detection and repair</li><li>Compressors and condensers</li><li>Radiators and thermostats</li><li>Water pumps and coolant flushes</li><li>Heater and blower faults</li></ul>
+<div class="note">If the air is warm or the temperature gauge climbs, get it looked at before it becomes a bigger repair.</div></div></div>
+
+<div class="svc-full"><div class="svc-top"><span class="ico">🛢️</span><div><h3>Routine maintenance</h3><p>The small, regular jobs that keep the expensive ones away.</p></div></div>
+<div class="svc-body"><ul><li>Oil and filter changes</li><li>Air, cabin and fuel filters</li><li>Belts and hoses</li><li>Fluid checks and top-ups</li><li>Tyres, rotations and repairs</li><li>Battery and charging checks</li></ul>
+<div class="note">Regular servicing is the cheapest way to avoid a roadside breakdown. We'll remind you when it's due.</div></div></div>
+
+<div class="svc-full"><div class="svc-top"><span class="ico">🔍</span><div><h3>Pre-purchase checks</h3><p>Buying used? We'll look it over and tell you what you're taking on.</p></div></div>
+<div class="svc-body"><ul><li>Full mechanical inspection</li><li>Electrical and diagnostics scan</li><li>Written summary of findings</li><li>Repair cost estimate</li><li>Fleet and small-business checks</li><li>Advice on whether to walk away</li></ul>
+<div class="note">An hour of inspection is cheap next to buying someone else's problem. Ask before you hand over the money.</div></div></div>
+</div>
+</section>
+
+<section class="why"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">How we work</p><h2>What you can expect</h2><p>Three things we won't compromise on.</p></div>
+<ul>
+<li><b>You hear the diagnosis first</b><span>We explain what's wrong and what it costs before we touch anything.</span></li>
+<li><b>No upselling</b><span>If it doesn't need it, we won't sell it. Thirty-five years of repeat customers is worth more than one invoice.</span></li>
+<li><b>The same family since 1991</b><span>You're dealing with the owners, not a call centre.</span></li>
+</ul>
+</div></section>
+
+<div class="band"><div class="wrap"><div><h2>Not sure what it needs?</h2><p>Describe the symptoms and we'll tell you where to start.</p></div><a class="btn dark" href="tel:+18139885689">📞 (813) 988-5689</a></div></div>
+
+<section style="padding:0;"><div class="wrap" style="padding:0;"></div></section>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><h4>Mike's Garage &amp; Auto Repair</h4><p style="margin:0 0 10px;">Family owned auto repair in Tampa since 1991. All makes and models, with a speciality in electrical diagnostics.</p><p style="margin:0;">8767 N 50th St, Tampa, FL 33617</p></div>
+<div><h4>Services</h4><ul><li><a href="./">Electrical &amp; diagnostics</a></li><li><a href="./">Brakes &amp; suspension</a></li><li><a href="./">Engine &amp; transmission</a></li><li><a href="./">A/C &amp; cooling</a></li><li><a href="./">Pre-purchase checks</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="tel:+18139885689">(813) 988-5689</a></li><li><a href="mailto:mgarage@tampabay.rr.com">mgarage@tampabay.rr.com</a></li><li>Mon–Fri, 8:00 AM – 5:00 PM</li><li>Closed weekends</li></ul></div>
+</div>
+<div class="fbot"><span>Sample site designed by <b style="color:#fff;">Digital Frame</b> · Tampa, FL</span><span>Preview only. Details taken from public listings. Not affiliated with or endorsed by Mike's Garage.</span></div>
+</div></footer>
+<a class="mobile-cta btn" href="tel:+18139885689" style="position:fixed;left:16px;right:16px;bottom:16px;z-index:50;text-align:center;box-shadow:0 8px 26px rgba(0,0,0,.32);">📞 Call the shop</a>
+</body>
+</html>

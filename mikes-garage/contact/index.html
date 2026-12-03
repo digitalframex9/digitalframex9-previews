@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact &amp; Book a Repair — Mike's Garage, Tampa FL</title>
+<meta name="description" content="Call (813) 988-5689 or request a repair online. 8767 N 50th St, Tampa FL 33617. Family owned since 1991.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1117;--ink-2:#1a222d;--muted:#5c6b7a;--line:#e4e8ee;--line-2:#cdd5df;--accent:#e8590c;--accent-2:#ff7a2f;--accent-dark:#c2450a;--steel:#0f1720;--bg:#f6f8fa;--white:#fff;--radius:14px;--shadow:0 1px 2px rgba(13,17,23,.06),0 8px 24px rgba(13,17,23,.07);}
+*{box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Inter,sans-serif;}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px;}
+.eyebrow{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);}
+.topbar{background:var(--steel);color:#c9d3de;font-size:.83rem;}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 22px;flex-wrap:wrap;}
+.topbar b{color:#fff;}.topbar .dot{color:var(--accent-2);}
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 22px;}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);}
+.logo-mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));display:grid;place-items:center;color:#fff;font-family:"Barlow Condensed";font-weight:700;font-size:1.35rem;flex:none;}
+.logo-txt{font-family:"Barlow Condensed";font-weight:700;font-size:1.32rem;line-height:1.05;}
+.logo-txt small{display:block;font-family:Inter;font-weight:500;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+nav{display:flex;gap:22px;align-items:center;}
+nav a{color:var(--ink-2);text-decoration:none;font-size:.93rem;font-weight:500;}
+nav a:hover,nav a.on{color:var(--accent);}
+.bar-cta{display:flex;align-items:center;gap:14px;}
+.tel{font-weight:700;color:var(--ink);text-decoration:none;font-size:1.02rem;white-space:nowrap;}
+.tel:hover{color:var(--accent);}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-weight:600;font-size:.95rem;border:none;cursor:pointer;box-shadow:0 4px 14px rgba(232,89,12,.28);transition:.18s;}
+.btn:hover{background:var(--accent-dark);transform:translateY(-1px);}
+.btn.dark{background:var(--ink);box-shadow:none;}.btn.dark:hover{background:#000;}
+.menu-btn{display:none;background:none;border:1px solid var(--line-2);border-radius:9px;padding:9px 12px;font-size:1.1rem;cursor:pointer;}
+.page-head{background:var(--steel);color:#fff;position:relative;overflow:hidden;}
+.page-head::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 340px at 85% -20%,rgba(232,89,12,.36),transparent 62%),radial-gradient(600px 320px at 5% 120%,rgba(29,78,216,.2),transparent 60%),linear-gradient(180deg,#0f1720,#131d29);}
+.page-head::after{content:"";position:absolute;inset:0;opacity:.28;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:56px 56px;}
+.page-head .wrap{position:relative;z-index:2;padding:60px 22px 62px;}
+.page-head h1{font-size:3.1rem;line-height:1.05;margin:14px 0 16px;text-transform:uppercase;font-weight:700;}
+.page-head h1 em{font-style:normal;color:var(--accent-2);}
+.page-head p{color:#c3cedb;max-width:44rem;margin:0;font-size:1.06rem;}
+.crumbs{font-size:.82rem;color:#8fa0b2;}.crumbs a{color:#c3cedb;text-decoration:none;}.crumbs a:hover{color:var(--accent-2);}
+section{padding:74px 0;}
+.sec-head{max-width:640px;margin-bottom:34px;}
+.sec-head h2{font-size:2.35rem;margin:10px 0 10px;text-transform:uppercase;line-height:1.08;}
+.sec-head p{color:var(--muted);margin:0;font-size:1.02rem;}
+.cgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:#fff;}
+.card h3{font-size:1.5rem;margin:0 0 6px;text-transform:uppercase;}
+.card .sub{color:var(--muted);font-size:.94rem;margin:0 0 20px;}
+.field{margin-bottom:14px;}
+.field label{display:block;font-size:.82rem;font-weight:600;color:var(--ink-2);margin-bottom:6px;}
+.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid var(--line-2);border-radius:9px;font:inherit;font-size:.95rem;background:#fcfdfe;color:var(--ink);}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(232,89,12,.35);border-color:var(--accent);}
+.field textarea{resize:vertical;min-height:110px;}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.card .btn{width:100%;text-align:center;}
+.card .fine{font-size:.79rem;color:var(--muted);margin:12px 0 0;text-align:center;}
+.info-list{list-style:none;padding:0;margin:0;}
+.info-list li{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);}
+.info-list li:last-child{border-bottom:none;}
+.info-list .ico{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,rgba(232,89,12,.13),rgba(232,89,12,.05));display:grid;place-items:center;font-size:1.15rem;flex:none;}
+.info-list b{display:block;font-size:.79rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:3px;}
+.info-list a,.info-list span{color:var(--ink);text-decoration:none;font-weight:600;font-size:1rem;}
+.info-list a:hover{color:var(--accent);}
+.info-list .plain{font-weight:400;color:var(--muted);font-size:.94rem;}
+table.hours{width:100%;border-collapse:collapse;font-size:.94rem;margin-top:6px;}
+table.hours td{padding:9px 0;border-bottom:1px solid var(--line);}
+table.hours td:last-child{text-align:right;font-weight:600;}
+table.hours tr:last-child td{border-bottom:none;}
+.closed{color:var(--muted);font-weight:500 !important;}
+.open-now{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:600;background:rgba(22,163,74,.1);color:#15803d;padding:4px 10px;border-radius:999px;margin-bottom:14px;}
+.open-now i{width:7px;height:7px;border-radius:50%;background:#16a34a;display:block;}
+.map{border:1px solid var(--line-2);border-radius:var(--radius);overflow:hidden;min-height:340px;position:relative;background:#e8edf2;margin-top:30px;}
+.map iframe{width:100%;height:100%;border:0;position:absolute;inset:0;}
+.faq{border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-bottom:14px;background:#fff;}
+.faq h3{font-size:1.15rem;margin:0 0 6px;text-transform:none;font-family:Inter;font-weight:600;}
+.faq p{margin:0;color:var(--muted);font-size:.95rem;}
+.faqs{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+footer{background:var(--steel);color:#93a2b3;padding:52px 0 34px;font-size:.9rem;}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;margin-bottom:34px;}
+footer h4{font-family:"Barlow Condensed";font-size:1.1rem;color:#fff;text-transform:uppercase;letter-spacing:.04em;margin:0 0 13px;}
+footer a{color:#c3cedb;text-decoration:none;}footer a:hover{color:var(--accent-2);}
+footer ul{list-style:none;padding:0;margin:0;}footer li{margin-bottom:8px;}
+.fbot{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;}
+.demo-note{background:#fff8e1;border:1px solid #f0d999;border-radius:10px;padding:13px 16px;font-size:.86rem;margin:0 0 26px;color:#6b5410;}
+.mobile-cta{display:none;}
+@media (max-width:980px){.page-head h1{font-size:2.4rem;}.cgrid{grid-template-columns:1fr;}.fgrid{grid-template-columns:1fr 1fr;}nav{display:none;}.menu-btn{display:block;}}
+@media (max-width:640px){.page-head h1{font-size:2rem;}.sec-head h2{font-size:1.8rem;}section{padding:52px 0;}.bar-cta .btn{display:none;}.row2{grid-template-columns:1fr;}.fgrid{grid-template-columns:1fr;gap:24px;}.mobile-cta{display:block;}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span><span class="dot">●</span> Family owned in Tampa since 1991 · All makes &amp; models</span><span>Mon–Fri <b>8:00 AM – 5:00 PM</b> · 8767 N 50th St</span></div></div>
+<header><div class="wrap bar">
+<a class="logo" href="../"><span class="logo-mark">MG</span><span class="logo-txt">Mike's Garage<small>Auto Repair · Tampa</small></span></a>
+<nav><a href="../#services">Services</a><a href="../#about">About us</a><a href="../#reviews">Reviews</a><a href="../#visit">Visit</a><a href="./" class="on">Contact</a></nav>
+<div class="bar-cta"><a class="tel" href="tel:+18139885689">(813) 988-5689</a><a class="btn" href="#form">Book a repair</a><button class="menu-btn" aria-label="Menu">☰</button></div>
+</div></header>
+
+<div class="page-head"><div class="wrap">
+<p class="crumbs"><a href="../">Home</a> / Contact</p>
+<h1>Book it in or <em>just call us</em></h1>
+<p>We answer the phone during shop hours and we're happy to talk a problem through before you commit to anything.</p>
+</div></div>
+
+<section id="form"><div class="wrap">
+<div class="demo-note">Sample site built for <b>Mike's Garage</b> by Digital Frame. This form is a preview and isn't connected to a mailbox yet.</div>
+<div class="cgrid">
+<div class="card">
+<h3>Request a repair</h3>
+<p class="sub">Tell us the vehicle and what it's doing. We'll get back to you the same working day.</p>
+<form onsubmit="event.preventDefault(); this.querySelector('.btn').textContent='✓ Thanks — we will call you back';">
+<div class="row2"><div class="field"><label for="n">Your name</label><input id="n" placeholder="First and last" required></div><div class="field"><label for="p">Phone</label><input id="p" type="tel" placeholder="(813) 000-0000" required></div></div>
+<div class="row2"><div class="field"><label for="e">Email</label><input id="e" type="email" placeholder="you@example.com"></div><div class="field"><label for="v">Vehicle</label><input id="v" placeholder="e.g. 2014 Honda Accord"></div></div>
+<div class="field"><label for="s">Service needed</label><select id="s"><option>Not sure — please advise</option><option>Electrical or diagnostics</option><option>Brakes or suspension</option><option>Engine or transmission</option><option>A/C or cooling</option><option>Routine maintenance</option><option>Pre-purchase check</option></select></div>
+<div class="field"><label for="m">What's it doing?</label><textarea id="m" placeholder="Noise when braking, warning light on, won't start, air is warm…"></textarea></div>
+<button class="btn" type="submit">Send my request</button>
+<p class="fine">Or call (813) 988-5689 — we answer during shop hours.</p>
+</form>
+</div>
+<div class="card">
+<h3>Find us</h3>
+<p class="sub">Off 50th Street, a few minutes from Busch Gardens and USF.</p>
+<ul class="info-list">
+<li><span class="ico">📞</span><div><b>Phone</b><a href="tel:+18139885689">(813) 988-5689</a></div></li>
+<li><span class="ico">📍</span><div><b>Address</b><span>8767 N 50th St, Tampa, FL 33617</span></div></li>
+<li><span class="ico">✉️</span><div><b>Email</b><a href="mailto:mgarage@tampabay.rr.com">mgarage@tampabay.rr.com</a></div></li>
+<li><span class="ico">🧭</span><div><b>Service area</b><span class="plain">Tampa, Temple Terrace, USF, Busch Gardens, New Tampa</span></div></li>
+</ul>
+<span class="open-now" style="margin-top:18px;"><i></i> Open weekdays 8 – 5</span>
+<table class="hours">
+<tr><td>Monday</td><td>8:00 AM – 5:00 PM</td></tr>
+<tr><td>Tuesday</td><td>8:00 AM – 5:00 PM</td></tr>
+<tr><td>Wednesday</td><td>8:00 AM – 5:00 PM</td></tr>
+<tr><td>Thursday</td><td>8:00 AM – 5:00 PM</td></tr>
+<tr><td>Friday</td><td>8:00 AM – 5:00 PM</td></tr>
+<tr><td>Saturday</td><td class="closed">Closed</td></tr>
+<tr><td>Sunday</td><td class="closed">Closed</td></tr>
+</table>
+</div>
+</div>
+<div class="map"><iframe title="Map to Mike's Garage" loading="lazy" src="https://www.google.com/maps?q=8767+N+50th+St,+Tampa,+FL+33617&output=embed"></iframe></div>
+</div></section>
+
+<section class="faqs"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">Questions</p><h2>Before you book</h2><p>The things people ask us most.</p></div>
+<div class="faq"><h3>Do I need an appointment?</h3><p>It helps, but walk-ins are welcome. Call ahead and we'll have a bay ready for you.</p></div>
+<div class="faq"><h3>How long will my car be with you?</h3><p>Depends on the job. Small repairs are often same-day; bigger work we'll give you a realistic timeline before we start.</p></div>
+<div class="faq"><h3>Can you find an electrical fault another shop missed?</h3><p>That's our speciality. Intermittent faults take time to trace properly, and that's exactly the work we do best.</p></div>
+<div class="faq"><h3>Do you work on my make and model?</h3><p>Foreign and domestic, all makes and models. If we genuinely can't help, we'll say so and point you somewhere that can.</p></div>
+</div></section>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><h4>Mike's Garage &amp; Auto Repair</h4><p style="margin:0 0 10px;">Family owned auto repair in Tampa since 1991. All makes and models, with a speciality in electrical diagnostics.</p><p style="margin:0;">8767 N 50th St, Tampa, FL 33617</p></div>
+<div><h4>Services</h4><ul><li><a href="../services/">Electrical &amp; diagnostics</a></li><li><a href="../services/">Brakes &amp; suspension</a></li><li><a href="../services/">Engine &amp; transmission</a></li><li><a href="../services/">A/C &amp; cooling</a></li><li><a href="../services/">Pre-purchase checks</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="tel:+18139885689">(813) 988-5689</a></li><li><a href="mailto:mgarage@tampabay.rr.com">mgarage@tampabay.rr.com</a></li><li>Mon–Fri, 8:00 AM – 5:00 PM</li><li>Closed weekends</li></ul></div>
+</div>
+<div class="fbot"><span>Sample site designed by <b style="color:#fff;">Digital Frame</b> · Tampa, FL</span><span>Preview only. Details taken from public listings. Not affiliated with or endorsed by Mike's Garage.</span></div>
+</div></footer>
+<a class="mobile-cta btn" href="tel:+18139885689" style="position:fixed;left:16px;right:16px;bottom:16px;z-index:50;text-align:center;box-shadow:0 8px 26px rgba(0,0,0,.32);">📞 Call the shop</a>
+</body>
+</html>
